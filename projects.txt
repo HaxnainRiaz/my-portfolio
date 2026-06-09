@@ -1,0 +1,7 @@
+Projects
+
+1. Portfolio Repository
+   A Git and GitHub practice repository created for the Software Project Management lab.
+
+2. KYC Model Workspace
+   A learning workspace for experimenting with identity verification and AI-assisted development tasks.

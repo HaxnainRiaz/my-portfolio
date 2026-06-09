@@ -1,0 +1,7 @@
+Skills
+
+- Git repository initialization and configuration
+- Git staging, commits, branches, and merges
+- GitHub remote repository management
+- Software project documentation
+- Basic command-line workflow
