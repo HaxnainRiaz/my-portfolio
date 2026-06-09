@@ -1,0 +1,5 @@
+About Me
+
+My name is Hasnain. I am a Software Project Management student learning Git and GitHub fundamentals.
+
+I am building this portfolio repository to practice version control, meaningful commits, branching, merging, and repository management.
