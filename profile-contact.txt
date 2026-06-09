@@ -1,3 +1,0 @@
-Contact
-
-This temporary file is included to demonstrate file rename and delete operations during repository management.
