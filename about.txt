@@ -5,3 +5,5 @@ My name is Hasnain. I am a Software Project Management student learning Git and 
 I am building this portfolio repository to practice version control, meaningful commits, branching, merging, and repository management.
 
 My academic focus includes planning software work, collaborating through repositories, and maintaining clear project documentation.
+
+This update was made on the update-profile branch to demonstrate branching, committing, and merging in Git.
